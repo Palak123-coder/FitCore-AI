@@ -3,7 +3,7 @@
 > Your intelligent fitness companion. Automatically track, correct, and conquer your workouts.
 
 > 🌐 **[Try the live web app →](https://fit-core-ai-web.vercel.app/)**
-*(A GIF of your app in action would go here)*
+
 
 ---
 
@@ -18,7 +18,7 @@ Millions embark on their fitness journey only to face common roadblocks:
 
 ## ✨ Our Solution
 
-**FitCore AI** is a smart mobile application that leverages your smartphone's camera to bring personalized, AI-powered fitness coaching directly to you. It transforms your phone into an intelligent personal trainer, making effective and safe workouts accessible and engaging for everyone.
+**FitCore AI** is a cross-platform fitness application that leverages your device's camera to bring personalized, AI-powered coaching directly to you — on mobile or web.
 
 ---
 
@@ -50,10 +50,7 @@ Millions embark on their fitness journey only to face common roadblocks:
 ## ▶️ Watch the Demo
 
 Check out this video to see FitCore AI in action:
-
-[![FitCore AI Demo](https://img.youtube.com/vi/whLpmXFvS6I/0.jpg)](https://youtube.com/shorts/whLpmXFvS6I?si=KYJY5prh2_m2gIMm)
-*(Note: Replace YOUR_YOUTUBE_VIDEO_ID in the image URL if you use a different video thumbnail)*
-
+<!-- Demo video: https://youtube.com/shorts/whLpmXFvS6I -->
 ---
 
 ## 🛣️ Future Roadmap
