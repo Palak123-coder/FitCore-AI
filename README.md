@@ -2,7 +2,7 @@
 
 > Your intelligent fitness companion. Automatically track, correct, and conquer your workouts.
 
-![FitCore AI Demo GIF](https://i.imgur.com/your_demo_link.gif)
+> 🌐 **[Try the live web app →](https://fit-core-ai-web.vercel.app/)**
 *(A GIF of your app in action would go here)*
 
 ---
